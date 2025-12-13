@@ -1,5 +1,3 @@
-# AWS Setup Guide for GitHub Actions → ECS (Fargate)
-
 This document explains **everything that must be configured in AWS** for this repository to:
 - Build & publish Docker images to GHCR
 - Deploy the image to **AWS ECS Fargate**
